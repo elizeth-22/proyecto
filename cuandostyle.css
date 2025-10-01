@@ -1,0 +1,12 @@
+img:hover{
+	height: 120px;
+	box-shadow: -5px -5px 10px #93c9a9;
+	border-radius: 10px;
+}
+img{
+	display: flex;
+	height: 120px;
+}
+.title{
+	font-family: ;
+}

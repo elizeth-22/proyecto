@@ -1,0 +1,14 @@
+.parrafo {
+    text-align: justify;
+	color: #052e1e;
+	text-shadow: 5px 5px 10px #b4dbcc;
+	margin-left: 100px;
+	margin-right: 100px;
+	margin-top: 50px;
+	font-size: 22px;
+	display: flex;
+}
+img{
+	margin-left: 10px;
+	width: 300px;
+}

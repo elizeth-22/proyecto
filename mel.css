@@ -1,0 +1,30 @@
+div p {
+	background-color: green;
+}
+.elis:hover{
+	width: 100px;
+	box-shadow: 5px 5px 10px #384b5c;
+}
+.libros{
+	margin-left: 200px;
+}
+.icono{
+	border-radius: 20px;
+}
+.icono:hover{
+	width: 100px;
+	box-shadow: 5px 10px 10px #005aa8;
+}
+.tit{
+	font-size: 50px;
+}
+.tit:hover{
+	font-size: 55px;
+	text-shadow: 5px 5px 10px #7e5a8a;
+}
+.tit-1{
+	font-size: 30px;
+}
+.tit-2{
+	font-size: 20px;
+}

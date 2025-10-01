@@ -1,0 +1,39 @@
+
+.seccion {
+      width: 200px; 
+      height: 50px; 
+      margin-bottom: 20px;
+      overflow: hidden; 
+      transition: height 0.50s; 
+      margin-left: 500px;
+      margin-top: 50px;
+    }
+
+
+.casilla {
+      font-size: 45px;
+      padding: 20px;
+      text-decoration-color: #10381a;
+      height: auto;
+      text-shadow: 8px 10px 12px #009d71;
+    }
+
+.casilla:hover{
+  font-size: 60px;
+}
+  .seccion1 { 
+    background-color: #0D47A1; 
+    border: double 3px;
+    border-radius: 15px;
+  }
+  .seccion2 {
+   background-color: #2962FF; 
+   border: double 3px;
+   border-radius: 15px;
+ }
+
+ 
+  .seccion:hover {
+      height: auto; 
+    }
+  
